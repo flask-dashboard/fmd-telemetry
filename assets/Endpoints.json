@@ -721062,5 +721062,13 @@
     "fmd_id": "cd188185-826c-4426-b435-79622ab9b4ef",
     "session": 1,
     "name": "custom_graphs"
+  },
+  {
+    "objectId": "wH6i2NPE6G",
+    "createdAt": "2026-12-17T07:37:31.937Z",
+    "updatedAt": "2026-12-17T07:37:31.937Z",
+    "fmd_id": "7d8d2a76-4547-4ed2-b9ab-f43f40916075",
+    "session": 1,
+    "name": "deploy_details"
   }
 ]
